@@ -1,0 +1,19 @@
+* Function name and var name
+
+You use lower camel case.
+
+```php
+function getPdoInstance() { }
+```
+
+* Class name
+
+You use upper camel case.
+
+```php
+class WordCard {}
+```
+
+* File name
+
+You use chain case.
