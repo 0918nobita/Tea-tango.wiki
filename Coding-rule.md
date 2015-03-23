@@ -1,4 +1,12 @@
-# Function name and var name
+# Format
+
+## Indent
+
+You use tab.
+
+# Name
+
+## Function name and var name
 
 You use lower camel case.
 
@@ -6,7 +14,7 @@ You use lower camel case.
 function getPdoInstance() { }
 ```
 
-# Class name
+## Class name
 
 You use upper camel case.
 
@@ -14,6 +22,6 @@ You use upper camel case.
 class WordCard {}
 ```
 
-# File name
+## File name
 
 You use chain case.
