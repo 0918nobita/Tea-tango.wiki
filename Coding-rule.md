@@ -28,7 +28,7 @@ You use chain case.
 
 ## Directory path
 
-Directory path must be end with slash character.
+Directory path must end with slash character.
 
 ```php
 /parent/child/
