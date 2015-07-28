@@ -25,3 +25,9 @@ class WordCard {}
 ## File name
 
 You use chain case.
+
+## Directory path
+
+Directory path must be end with slash character.
+
+/public_html/src/
