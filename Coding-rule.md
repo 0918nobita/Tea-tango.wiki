@@ -30,4 +30,6 @@ You use chain case.
 
 Directory path must be end with slash character.
 
+```php
 /public_html/src/
+```
